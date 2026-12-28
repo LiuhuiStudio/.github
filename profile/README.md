@@ -42,10 +42,10 @@ This organization is the official GitHub home of LIUHUI STUDIO. The personal acc
 ### Open-Source Repositories
 
 - **[ChunkSeal-Releases](https://github.com/LiuhuiStudio/ChunkSeal-Releases)** — official ChunkSeal Offline Decoder releases, public documentation and issue tracker.
-- **[LiuhuiInfra3D](https://github.com/LiuhuiStudio/LiuhuiInfra3D)** — parametric 3D road, bridge and tunnel generation engine for Minecraft.
-- **[ChunkHelm](https://github.com/LiuhuiStudio/ChunkHelm)** — local BYOK Minecraft server administration and builder automation.
-- **[LiuhuiOpsKit](https://github.com/LiuhuiStudio/LiuhuiOpsKit)** — open-source Paper server operations utilities.
-- **[LiuhuiPerfKit](https://github.com/LiuhuiStudio/LiuhuiPerfKit)** — open-source Paper performance diagnostics and benchmark utilities.
+- **[RoadGenBridge](https://github.com/LiuhuiStudio/RoadGenBridge)** — unofficial Paper 1.21.11 multiplayer server bridge for RoadGen Fabric clients (MIT).
+- **[BedrockPace](https://github.com/LiuhuiStudio/BedrockPace)** — per-player Bedrock view distance and native forms for Paper (MIT).
+- **[ProxyGateIP](https://github.com/LiuhuiStudio/ProxyGateIP)** — HAProxy PROXY Protocol real client IP restoration for Paper (MIT).
+- **[SquaremapPulse](https://github.com/LiuhuiStudio/SquaremapPulse)** — zero-lag Squaremap dirty-chunk refresh bridge for FAWE, AxiomPaper & Paper (GPL-3.0).
 
 ---
 
