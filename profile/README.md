@@ -1,3 +1,5 @@
+![suite](assets/og-studio.png)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/leozhang-mc/leozhang-mc/main/assets/profile_banner.svg" alt="LIUHUI STUDIO — MrGratitudeMC Official Engineering Hub" width="100%" />
 </p>
