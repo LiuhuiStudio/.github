@@ -55,4 +55,4 @@ This organization is the official GitHub home of LIUHUI STUDIO. The personal acc
 ---
 
 For product documentation, downloads and support, start at **[mrgratitudemc.com](https://mrgratitudemc.com)** or write to **[support@mrgratitudemc.com](mailto:support@mrgratitudemc.com)**.
-[Support us on Afdian](https://afdian.com/a/MrGratitudeMC)
+[Support us on Afdian](https://ifdian.net/a/MrGratitudeMC)
