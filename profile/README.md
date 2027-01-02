@@ -1,7 +1,7 @@
-![suite](assets/og-studio.png)
+![LIUHUI STUDIO](assets/og-studio.png)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/leozhang-mc/leozhang-mc/main/assets/profile_banner.svg" alt="LIUHUI STUDIO — MrGratitudeMC Official Engineering Hub" width="100%" />
+  <img src="assets/profile_banner.svg" alt="LIUHUI STUDIO — MrGratitudeMC Official Engineering Hub" width="100%" />
 </p>
 
 <p align="center">
@@ -11,48 +11,55 @@
   <a href="mailto:support@mrgratitudemc.com"><img src="https://img.shields.io/badge/Support-support%40mrgratitudemc.com-0D1118?style=flat-square&logo=gmail&logoColor=38BDF8&labelColor=131924" alt="Support Email" /></a>
 </p>
 
----
+<p align="center">
+  <strong><a href="https://mrgratitudemc.com/wiki/">Plugin Wiki &amp; Tree Guides (EN)</a></strong> ·
+  <strong><a href="https://mrgratitudemc.com/zh/wiki/">中文树状图文教程</a></strong> ·
+  <strong><a href="https://mrgratitudemc.com/products/">Official Store</a></strong> ·
+  <strong><a href="https://www.patreon.com/c/MrGratitudeMC">Patreon</a></strong> ·
+  <strong><a href="https://ifdian.net/a/MrGratitudeMC">爱发电 (Afdian)</a></strong> ·
+  <strong><a href="https://mrgratitudemc.com/verify/">Verify SHA-256</a></strong>
+</p>
 
-**LIUHUI STUDIO · MrGratitudeMC** builds Minecraft Paper / Folia / Fabric security, BYOK operations, 3D civil infrastructure and open-source server tooling.
+**LIUHUI STUDIO · MrGratitudeMC（流徽工作室）** builds cross-era **Minecraft `Paper / Purpur / Folia 1.21.4–26.4.1`**, **Velocity**, and **Fabric / NeoForge** civil infrastructure, drivable vehicles, living city transit, anti-theft security, local-BYOK AI operations, and zero-dependency open-source server tooling.
 
-This organization is the official GitHub home of LIUHUI STUDIO. The personal account [@leozhang-mc](https://github.com/leozhang-mc) is the maintainer account and points here for official releases and project hubs.
+> **30-Second Architecture Guide / 30 秒架构导览**
+> - **100% Vanilla Player Friendly**: Every server plugin runs **server-side** (`plugins/`). Regular players join with **unmodified vanilla Java or Bedrock clients (zero mods required)**.
+> - **Optional `$0` MIT Companion Mods**: Client mods (`ChunkHelm-HUD`, `ChunkSpan Cockpit`, `ChunkDrive Companion`, `YamipaOfflineViewer`) are **permanently free, MIT open-source, zero-telemetry** cockpits for builders and power users.
+> - **Clean Copyleft Isolation**: Optional `GPL-3.0-only` bridges (`WE-Bridge`, `PAPI-Bridge`, `SquaremapPulse`) are distributed separately at `$0` with zero proprietary compile-time coupling.
 
-### Official Platform Accounts
+### Flagship & Commercial / Freemium Suite（核心旗舰与免费矩阵）
 
-| Platform | Account |
-| :--- | :--- |
-| Website | [mrgratitudemc.com](https://mrgratitudemc.com) |
-| GitHub | [@LiuhuiStudio](https://github.com/LiuhuiStudio) |
-| Modrinth | [@MrGratitudeMC](https://modrinth.com/user/MrGratitudeMC) |
-| Discord | [mrgratitudemc](https://discord.gg/kjgAytxygB) |
-| Telegram | [@MrGratitudeMC](https://t.me/MrGratitudeMC) |
-| YouTube | [@MrGratitudeMC](https://www.youtube.com/@MrGratitudeMC) |
-| Support | [support@mrgratitudemc.com](mailto:support@mrgratitudemc.com) |
-
----
-
-### Flagship Software
-
-| Product | Current Line | Target Platform | Highlights & Public Access |
+| Product | Current Line | Target Platforms | Highlights & Public Repositories |
 | :--- | :--- | :--- | :--- |
-| **[ChunkSeal](https://mrgratitudemc.com/chunkseal/)** | `v3.2.1` · **LIVE** | Paper & Folia `1.20.4–1.21.11` & `26.1+` · Java 21+ | Zero-GPL native Netty dual-stratum `BCH(128,50)` + `SipHash-2-4` chunk watermarking, `D4` 8-orientation blind recovery and offline Blueprint decoder. [Offline CLI & Desktop v3.2.1](https://github.com/LiuhuiStudio/ChunkSeal-Releases/releases/tag/v3.2.1) |
-| **[ChunkHelm](https://mrgratitudemc.com/ai/)** | `v5.9.0` · **LIVE** | Paper `1.21.11` + Free MIT Fabric `1.21.11` HUD · Java 21 | Not another chat wrapper — a real AI agent harness inside Minecraft. Reads your server, drafts structured Change Proposals, and executes only what you approve (100% Local BYOK, 64+ models, 10 UI languages). [MIT HUD v5.7.5](https://github.com/LiuhuiStudio/ChunkHelm-HUD/releases/tag/v5.7.5) · [Guide](https://mrgratitudemc.com/guide/#chunkhelm) |
-| **[ChunkSpan 3D (LiuhuiInfra3D)](https://mrgratitudemc.com/infra3d/)** | `v5.7.0` · **Free Live · Pro Polishing** | Paper `1.21.11` + `$0` MIT Fabric `1.21.11` Cockpit · Java 21 | In-game 3D road, bridge, tunnel & rail voxel builder for Minecraft: 12 Pro multi-level & 4 flagship CN highway interchange topologies (21 total including 9 Free), 12 pier-smart bridges, TrainCarts rail validation & WAL undo. [MIT Cockpit](https://github.com/LiuhuiStudio/LiuhuiInfra3D-Fabric/releases/tag/v5.6.0) · [GPL-3.0 WE-Bridge](https://github.com/LiuhuiStudio/LiuhuiInfra3D-WE-Bridge/releases/tag/v5.6.0) |
+| **[ChunkSpan 3D](https://mrgratitudemc.com/chunkspan/)** *(formerly LiuhuiInfra3D)* | **`v5.7.0` LIVE** *(v6.3.1 polishing)* | Paper `1.21.11` + `$0` MIT Fabric Cockpit | In-game 3D highway, multi-level interchange, pier-smart bridge, tunnel & TrainCarts rail voxel builder with WAL undo. [MIT 3D Cockpit](https://github.com/LiuhuiStudio/LiuhuiInfra3D-Fabric) · [GPL-3.0 WE-Bridge](https://github.com/LiuhuiStudio/LiuhuiInfra3D-WE-Bridge) · [Tree Guide](https://mrgratitudemc.com/wiki/chunkspan/) |
+| **[ChunkTransit](https://mrgratitudemc.com/chunktransit/)** | **`v2.5.0` · LIVE** | Paper / Purpur / Folia `1.21.4–26.4.1` & Youer `1.21.1` | Living city AI traffic, grade-separated road scanner, auto-routing bus lines & lock-free OBB fleet scheduling — zero client mods required for passengers. [Tree Guide](https://mrgratitudemc.com/wiki/chunktransit/) |
+| **[ChunkDrive](https://mrgratitudemc.com/wiki/chunkdrive/)** | **`V1.0` · Free Public Preview** | Paper / Purpur / Folia `1.21.4–26.4.1` & Youer `1.21.1` + 5-Target MIT Mod | Sculpted 16-sided-wheel drivable vehicles, working hinged doors/wipers/mirrors, `/cd build` 30s voxel vehicle builder & native `ChunkTransit v2.5.0` shared fleet coexistence. [Release Hub](https://github.com/LiuhuiStudio/ChunkDrive-Releases) |
+| **[ChunkSeal](https://mrgratitudemc.com/chunkseal/)** | **`v3.2.1` · LIVE** | Paper & Folia `1.20.4–26.4.1` · Java 21 & 25 | Zero-GPL Netty dual-stratum `BCH(128,50)` + `SipHash-2-4` chunk watermarking, `D4` 8-orientation blind recovery & offline `.bp/.litematic/.mca/.mcworld` decoder. [Forensics CLI & Desktop](https://github.com/LiuhuiStudio/ChunkSeal-Releases) |
+| **[ChunkHelm](https://mrgratitudemc.com/chunkhelm/)** | **`v5.9.0` · LIVE** | Paper / Purpur / Folia `1.21.4–26.4.1` + `$0` MIT Fabric HUD | Approval-gated local-BYOK AI server copilot & operations harness inside Minecraft (64+ models, 4-domain isolation, 10 UI languages). [MIT Companion HUD](https://github.com/LiuhuiStudio/ChunkHelm-HUD) · [Tree Guide](https://mrgratitudemc.com/wiki/chunkhelm/) |
+| **[ChunkSlate](https://mrgratitudemc.com/chunkslate/)** | **`v1.3.2` · FREE (MIT)** | Paper / Purpur / Folia `1.21.4–26.4.1` | Full-featured 5-surface menu engine (Native Dialog, Spatial UI, Chest, Book & Bedrock Forms) + 3D Offline Studio, `$0` MIT. [Releases & GPL-3.0 PAPI Bridge](https://github.com/LiuhuiStudio/ChunkSlate-Releases) |
+| **[ChunkStreet](https://mrgratitudemc.com/chunkstreet/)** | **`v1.4.1` · LIVE** | Paper / Purpur / Folia `1.21.4–26.4.1` | Closed-loop fictional guild exchange & FIFO order-book tycoon simulation (zero real-money value, zero cash-out). [Free Releases](https://github.com/LiuhuiStudio/ChunkStreet-Releases) |
+| **[ChunkLounge](https://mrgratitudemc.com/chunklounge/)** | **`v2.0.0` · `$0` FREE** | Paper / Purpur / Folia `1.21.4–26.4.1` | 20 classic tabletop board & card games for vanilla servers (`$0`, zero gambling, optional MIT Fabric Terminal). [Free Releases](https://github.com/LiuhuiStudio/ChunkLounge-Releases) |
 
----
+### 100% Free & Open-Source Infrastructure（永久免费开源基础设施与工具链）
 
-### Open-Source Repositories
+- **[ChunkVisa](https://github.com/LiuhuiStudio/ChunkVisa)** (`v1.0.0` · **MIT**) — Zero-trust cross-proxy Ed25519 signed transfer cookies & server federation for `Paper 1.20.5–26.4.1` and `Velocity 3.3/3.4+` (zero shared `forwarding.secret`).
+- **[YamipaOfflineViewer](https://github.com/LiuhuiStudio/YamipaOfflineViewer)** (`v1.0.1` · **MIT**) — Zero-Mixin/Zero-HTTP `Fabric 26.3` full-color offline viewer + Python vanilla map-baker for viewing `YamipaPlugin` billboards in single-player saves.
+- **[ProxyGateIP](https://github.com/LiuhuiStudio/ProxyGateIP)** (`v1.0.0` · **MIT**) — Selective whitelist HAProxy PROXY Protocol v1/v2 real client IP restoration allowing direct & proxied connections to coexist safely.
+- **[BedrockPace](https://github.com/LiuhuiStudio/BedrockPace)** (`v1.2.0` · **MIT**) — Per-player Bedrock view-distance presets, anti-break hotbar menu clock & zero-compile-dependency reflection Cumulus native forms for Geyser/Floodgate.
+- **[SquaremapPulse](https://github.com/LiuhuiStudio/SquaremapPulse)** (`v1.0.0` · **GPL-3.0-only**) — Unofficial zero-lag Squaremap dirty-chunk incremental refresh bridge for FastAsyncWorldEdit (FAWE), AxiomPaper & ChunkSpan 3D.
+- **[RoadGenBridge](https://github.com/LiuhuiStudio/RoadGenBridge)** (`v1.2.0` · **MIT**) — Unofficial `Paper 1.21.11` multiplayer server bridge for `DozenesStudio/RoadGen` Fabric clients with per-player undo/redo & protection hooks.
+- **More Free MIT Utilities on [mrgratitudemc.com/wiki/](https://mrgratitudemc.com/wiki/)** — `CitizensGUI-Next`, `ChunkGeoIP`, `ChunkJarLock`, `ChunkStackClean`, `ResMoveGuard` & `LiuhuiDailySign`.
 
-- **[LiuhuiInfra3D-Fabric](https://github.com/LiuhuiStudio/LiuhuiInfra3D-Fabric)** — MIT-licensed `$0` Fabric 1.21.11 3D Cockpit client mod for ChunkSpan 3D (LiuhuiInfra3D).
-- **[LiuhuiInfra3D-WE-Bridge](https://github.com/LiuhuiStudio/LiuhuiInfra3D-WE-Bridge)** — standalone GPL-3.0-only FAWE/WorldEdit/WorldGuard Bukkit SPI adapter for ChunkSpan 3D (LiuhuiInfra3D).
-- **[ChunkHelm-HUD](https://github.com/LiuhuiStudio/ChunkHelm-HUD)** — MIT-licensed `$0` Fabric 1.21.11 ImGui HUD companion for ChunkHelm.
-- **[ChunkSeal-Releases](https://github.com/LiuhuiStudio/ChunkSeal-Releases)** — official ChunkSeal Offline Decoder releases, public documentation and issue tracker.
-- **[RoadGenBridge](https://github.com/LiuhuiStudio/RoadGenBridge)** — unofficial Paper 1.21.11 multiplayer server bridge for RoadGen Fabric clients (MIT).
-- **[BedrockPace](https://github.com/LiuhuiStudio/BedrockPace)** — per-player Bedrock view distance and native forms for Paper (MIT).
-- **[ProxyGateIP](https://github.com/LiuhuiStudio/ProxyGateIP)** — HAProxy PROXY Protocol real client IP restoration for Paper (MIT).
-- **[SquaremapPulse](https://github.com/LiuhuiStudio/SquaremapPulse)** — zero-lag Squaremap dirty-chunk refresh bridge for FAWE, AxiomPaper & Paper (GPL-3.0).
+### 中文导览（流徽工作室 · 全系原版直连生态）
 
----
+**流徽工作室（LIUHUI STUDIO / MrGratitudeMC）** 专注于现代城市建筑服、跨服群组网络与高并发 Paper / Folia 服务端工具研发。普通玩家 **100% 原版直连免装模组**；建筑师与管理员可按需选配永久免费的 MIT 客户端工作台模组。
 
-For product documentation, downloads and support, start at **[mrgratitudemc.com](https://mrgratitudemc.com)** or write to **[support@mrgratitudemc.com](mailto:support@mrgratitudemc.com)**.
-[Support us on Afdian](https://ifdian.net/a/MrGratitudeMC)
+- **树状图文教程与配置百科**：[Plugin Wiki (EN)](https://mrgratitudemc.com/wiki/) · [中文树状图文教程 (ZH Wiki)](https://mrgratitudemc.com/zh/wiki/) · [版本更新日志](https://mrgratitudemc.com/zh/changelog/)
+- **官方获取与正版支持渠道**：
+  - **官方网站与商店**：[mrgratitudemc.com](https://mrgratitudemc.com) · [产品矩阵](https://mrgratitudemc.com/products/)
+  - **Patreon（海外支持与商业授权）**：[patreon.com/c/MrGratitudeMC](https://www.patreon.com/c/MrGratitudeMC)
+  - **爱发电（中文社区支持与赞助）**：[ifdian.net/a/MrGratitudeMC](https://ifdian.net/a/MrGratitudeMC)
+  - **社区与视频**：[Discord 社区与工单](https://discord.gg/kjgAytxygB) · [Telegram 频道](https://t.me/MrGratitudeMC) · [YouTube 实机演示](https://www.youtube.com/@MrGratitudeMC)
+  - **技术支持与安全上报**：`support@mrgratitudemc.com`（维护者主账号：[@leozhang-mc](https://github.com/leozhang-mc)）
+
+*NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.*
