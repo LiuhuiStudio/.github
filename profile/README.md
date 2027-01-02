@@ -43,7 +43,7 @@
 ### 100% Free & Open-Source Infrastructure（永久免费开源基础设施与工具链）
 
 - **[ChunkVisa](https://github.com/LiuhuiStudio/ChunkVisa)** (`v1.0.0` · **MIT**) — Zero-trust cross-proxy Ed25519 signed transfer cookies & server federation for `Paper 1.20.5–26.4.1` and `Velocity 3.3/3.4+` (zero shared `forwarding.secret`).
-- **[YamipaOfflineViewer](https://github.com/LiuhuiStudio/YamipaOfflineViewer)** (`v1.1.1` · **MIT**) — Zero-Mixin/Zero-HTTP `Fabric 1.21.1–26.4.1` full-color offline viewer + Python vanilla map-baker for viewing `YamipaPlugin` billboards in single-player saves.
+- **[YamipaOfflineViewer](https://github.com/LiuhuiStudio/YamipaOfflineViewer)** (`v1.1.2` · **MIT**) — Zero-Mixin/Zero-HTTP `Fabric 1.21.1–26.4.1` full-color offline viewer + Python vanilla map-baker for viewing `YamipaPlugin` billboards in single-player saves.
 - **[ProxyGateIP](https://github.com/LiuhuiStudio/ProxyGateIP)** (`v1.0.0` · **MIT**) — Selective whitelist HAProxy PROXY Protocol v1/v2 real client IP restoration allowing direct & proxied connections to coexist safely.
 - **[BedrockPace](https://github.com/LiuhuiStudio/BedrockPace)** (`v1.2.0` · **MIT**) — Per-player Bedrock view-distance presets, anti-break hotbar menu clock & zero-compile-dependency reflection Cumulus native forms for Geyser/Floodgate.
 - **[SquaremapPulse](https://github.com/LiuhuiStudio/SquaremapPulse)** (`v1.0.0` · **GPL-3.0-only**) — Unofficial zero-lag Squaremap dirty-chunk incremental refresh bridge for FastAsyncWorldEdit (FAWE), AxiomPaper & ChunkSpan 3D.
